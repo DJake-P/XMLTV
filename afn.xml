@@ -2,11 +2,86 @@
 <!DOCTYPE tv SYSTEM "xmltv.dtd">
 
 <tv source-info-url="https://v3.myafn.dodmedia.osd.mil/" source-info-name="nyAFN" generator-info-name="XMLTV/$Id: tv_grab_na_dd.in,v 1.70 2008/03/03 15:21:41 rmeden Exp $" generator-info-url="http://www.xmltv.org/">
-  <channel id="I10436.labs.zap2it.com">
-    <display-name>13 KERA</display-name>
+  <channel id="5000">
+    <display-name>TBN</display-name>
   </channel>
-  <channel id="I10759.labs.zap2it.com">
-    <display-name>11 KTVT</display-name>
-    <icon src="file://C:\Perl\site/share/xmltv/icons/KTVT.gif" />
+  <channel id="5001">
+    <display-name>EWTN</display-name>
   </channel>
+  <channel id="5002">
+    <display-name>AFN The Voice</display-name>
+  </channel>
+  <channel id="5003">
+    <display-name>AFN Country</display-name>
+  </channel>
+  <channel id="5004">
+    <display-name>Talk Sports</display-name>
+  </channel>
+  <channel id="5005">
+    <display-name>AFN Gravity</display-name>
+  </channel>
+  <channel id="5006">
+    <display-name>NPR</display-name>
+  </channel>
+  <channel id="5007">
+    <display-name>Talk Sports 2</display-name>
+  </channel>
+  <channel id="5008">
+    <display-name>Music</display-name>
+  </channel>
+  <channel id="5009">
+    <display-name>AFN Tokyo</display-name>
+  </channel>
+  <channel id="5010">
+    <display-name>AFN Tokyo 2</display-name>
+  </channel>
+  <channel id="5011">
+    <display-name>NHK G</display-name>
+  </channel>
+  <channel id="5012">
+    <display-name>NHK E</display-name>
+  </channel>
+  <channel id="5013">
+    <display-name>JTV</display-name>
+  </channel>
+  <channel id="5014">
+    <display-name>JTV Sports</display-name>
+  </channel>
+  <channel id="5015">
+    <display-name>JTV2</display-name>
+  </channel>
+  <channel id="5016">
+    <display-name>JTV Sports 2</display-name>
+  </channel>
+  <channel id="5017">
+    <display-name>JTV Sports 3</display-name>
+  </channel>
+  <channel id="5018">
+    <display-name>AFN News</display-name>
+  </channel>
+  <channel id="5019">
+    <display-name>AFN Sports 2</display-name>
+  </channel>
+  <channel id="5020">
+    <display-name>AFN Channel Guide</display-name>
+  </channel>
+  <channel id="5021">
+    <display-name>AFN Family</display-name>
+  </channel>
+  <channel id="5022">
+    <display-name>AFN Movie</display-name>
+  </channel>
+  <channel id="5023">
+    <display-name>AFN Sports</display-name>
+  </channel>
+  <channel id="5024">
+    <display-name>AFN Prime Atlantic</display-name>
+  </channel>
+  <channel id="5025">
+    <display-name>AFN Spectrum</display-name>
+  </channel>
+  <channel id="5026">
+    <display-name>AFN Prime Pacific</display-name>
+  </channel>
+
 </tv>
