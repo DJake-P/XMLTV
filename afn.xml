@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+
+<tv source-info-url="https://v3.myafn.dodmedia.osd.mil/" source-info-name="nyAFN" generator-info-name="XMLTV/$Id: tv_grab_na_dd.in,v 1.70 2008/03/03 15:21:41 rmeden Exp $" generator-info-url="http://www.xmltv.org/">
+  <channel id="I10436.labs.zap2it.com">
+    <display-name>13 KERA</display-name>
+  </channel>
+  <channel id="I10759.labs.zap2it.com">
+    <display-name>11 KTVT</display-name>
+    <icon src="file://C:\Perl\site/share/xmltv/icons/KTVT.gif" />
+  </channel>
+</tv>
